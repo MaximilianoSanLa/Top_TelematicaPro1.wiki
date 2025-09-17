@@ -1,1 +1,2 @@
-![diagrama](https://github.com/user-attachments/assets/d087a98d-3cf5-46c2-bf23-b30ce55e671e)
+
+<img width="733" height="699" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/2d8ad03d-225c-44d8-b3dd-4be83e564d54" />
